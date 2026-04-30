@@ -16,7 +16,7 @@ from typing import Any, Dict, List, Union
 
 def setup_huggingface():
     hfUser = "devhem/"
-    hfToken = "#" # write mode hugging face token
+    hfToken = os.getenv("HF_TOKEN") # write mode hugging face token
     login(token=hfToken, add_to_git_credential=True)
 
 # Initialize Hugging Face authentication
